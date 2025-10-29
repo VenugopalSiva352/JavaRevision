@@ -1,8 +1,13 @@
-package org.learning.collections;
+package org.learning.collections.List;
 
 import java.util.*;
 
 public class LinkedListDemo {
+    /*
+    Suited for scenarios where frequent insertion and deletion occur at unpredictable positions (start, middle, or end),
+    like implementing stacks, queues, or efficient FIFO buffers.
+	•	Used in undo operations, playlist management, or real-time event pipelines
+     */
     public static void main(String[] args) {
         LinkedList<String> names = getNames();
 

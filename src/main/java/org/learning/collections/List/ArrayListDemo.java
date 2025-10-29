@@ -1,6 +1,10 @@
-package org.learning.collections;
+package org.learning.collections.List;
 import java.util.*;
-
+/*
+Ideal for storing and accessing large data in a resizable array when random access via index is frequent,
+and insertion or deletion usually occurs at the end.
+•Used in applications such as caching data loaded from a database, maintaining ordered lists for UI, and batch-processing elements
+*/
 public class ArrayListDemo {
     public static void main(String[] args) {
         ArrayList<String> list = getStrings();
